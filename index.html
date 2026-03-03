@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Video Guides</title>
+  <style>
+    :root {
+      --primary: #ff0000;     /* YouTube red */
+      --dark: #0f0f0f;
+      --gray: #aaaaaa;
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--dark);
+      color: white;
+    }
+    header {
+      background: black;
+      padding: 1.5rem;
+      text-align: center;
+      border-bottom: 1px solid #333;
+    }
+    h1 {
+      margin: 0;
+      font-size: 2.4rem;
+    }
+    .intro {
+      max-width: 800px;
+      margin: 1.5rem auto;
+      text-align: center;
+      color: var(--gray);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1.8rem;
+      max-width: 1400px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    .video-card {
+      background: #1a1a1a;
+      border-radius: 12px;
+      overflow: hidden;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .video-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 30px rgba(255,0,0,0.25);
+    }
+    .thumbnail-wrapper {
+      position: relative;
+      padding-top: 56.25%; /* 16:9 */
+    }
+    iframe {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+    }
+    .info {
+      padding: 1rem;
+    }
+    .title {
+      margin: 0 0 0.6rem;
+      font-size: 1.15rem;
+      line-height: 1.4;
+    }
+    .desc {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--gray);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>My Awesome Guides</h1>
+  </header>
+
+  <p class="intro">Step-by-step video tutorials • Updated regularly • All free on YouTube</p>
+
+  <div class="grid">
+
+    <!-- Example video card - duplicate & edit these -->
+    <div class="video-card">
+      <div class="thumbnail-wrapper">
+        <!-- Replace v=VIDEO_ID with your real YouTube ID -->
+        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+                title="Video guide" frameborder="0" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowfullscreen></iframe>
+      </div>
+      <div class="info">
+        <h3 class="title">How to Get Started with [Topic] in 15 Minutes</h3>
+        <p class="desc">Beginner-friendly walkthrough • Tools you'll need • Common mistakes to avoid</p>
+      </div>
+    </div>
+
+    <!-- Add more cards here... -->
+
+  </div>
+
+</body>
+</html>
